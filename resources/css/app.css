@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, Cambria, serif;
+    --font-italic: 'Cormorant Garamond', Georgia, serif;
+
+    --color-wood-950: #160f0c;
+    --color-wood-900: #1e1511;
+    --color-wood-800: #2b1f19;
+    --color-wood-700: #3c2c23;
+    --color-wood-600: #4f3b2f;
+
+    --color-cream-50: #fcf9f3;
+    --color-cream-100: #f6f1e7;
+    --color-cream-200: #ece3d2;
+    --color-cream-300: #dfd1ba;
+
+    --color-espresso-900: #2b1d14;
+    --color-espresso-800: #3f2b1f;
+    --color-espresso-700: #5a4233;
+    --color-espresso-500: #856b59;
+
+    --color-latte-300: #dfbe98;
+    --color-latte-400: #cfa577;
+
+    --color-leaf-600: #4e6939;
+    --color-leaf-500: #628149;
+    --color-leaf-100: #e9f0e2;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-wood-900);
+        color: var(--color-cream-100);
+        font-family: var(--font-sans);
+    }
+}
+
+/* Signature dark roasted coffee-wood background inspired by KopiSubur Final Pitch slides */
+.bg-coffee-wood {
+    background-color: #1c1410;
+    background-image:
+        radial-gradient(ellipse 80% 50% at 15% 10%, rgba(124, 88, 60, 0.24), transparent 60%),
+        radial-gradient(ellipse 65% 45% at 88% 20%, rgba(98, 129, 73, 0.14), transparent 55%),
+        repeating-linear-gradient(
+            180deg,
+            rgba(255, 244, 230, 0.018) 0px,
+            rgba(255, 244, 230, 0.018) 2px,
+            rgba(10, 6, 4, 0.08) 2px,
+            rgba(10, 6, 4, 0.08) 7px
+        ),
+        linear-gradient(180deg, #1b130f 0%, #241913 48%, #1a120e 100%);
+}
+
+/* Subtle perspective architectural grid accent inspired by KopiSubur Lean Canvas */
+.bg-canvas-grid {
+    background-color: #241a15;
+    background-image:
+        linear-gradient(to right, rgba(223, 190, 152, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(223, 190, 152, 0.07) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+/* Warm parchment cream card matching Final Pitch rounded cards */
+.card-cream {
+    background-color: #f6f1e7;
+    color: #3f2b1f;
+    border-radius: 1.5rem;
+    box-shadow: 0 18px 40px -20px rgba(8, 5, 3, 0.65);
+}
+
+/* Frosted dark espresso card matching Design Thinking poster & Lean Canvas */
+.card-espresso {
+    background-color: rgba(48, 36, 29, 0.84);
+    border: 1px solid rgba(246, 241, 231, 0.18);
+    border-radius: 1.5rem;
+    backdrop-filter: blur(8px);
+}
+
+.eyebrow-kicker {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #dfbe98;
+}
+
+.script-accent {
+    font-family: var(--font-italic);
+    font-style: italic;
+}
